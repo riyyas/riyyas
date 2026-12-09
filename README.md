@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07121f,50:0b4d63,100:00c2a8&height=210&section=header&text=RIYYAS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Offensive%20Security%20%7C%20Cloud%20Security&descAlignY=59&descSize=18" width="100%" alt="Riyyas — Offensive Security and Cloud Security" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07121f,50:0b4d63,100:00c2a8&height=210&section=header&text=RIYYAS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Offensive%20Security%20%7C%20Cloud%20Security&descAlignY=59&descSize=18" width="100%" alt="Riyas — Offensive Security and Cloud Security" />
 
-<a href="https://github.com/riyyas"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2900&pause=900&color=00D9C0&center=true&vCenter=true&width=680&lines=Breaking+things+to+make+them+safer.;Web+%26+API+Penetration+Testing;Exploring+AWS+Cloud+Security;Always+learning.+Always+building." alt="Typing animation with security interests" /></a>
+<a href="https://github.com/riyas"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2900&pause=900&color=00D9C0&center=true&vCenter=true&width=680&lines=Breaking+things+to+make+them+safer.;Web+%26+API+Penetration+Testing;Exploring+AWS+Cloud+Security;Always+learning.+Always+building." alt="Typing animation with security interests" /></a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=riyyas&label=Profile%20Views&color=0e7490&style=for-the-badge" alt="GitHub profile views" />
-<a href="https://github.com/riyyas?tab=followers"><img src="https://img.shields.io/github/followers/riyyas?label=Followers&style=for-the-badge&color=0e7490&labelColor=0b1725" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=riyas&label=Profile%20Views&color=0e7490&style=for-the-badge" alt="GitHub profile views" />
+<a href="https://github.com/riyas?tab=followers"><img src="https://img.shields.io/github/followers/riyas?label=Followers&style=for-the-badge&color=0e7490&labelColor=0b1725" alt="GitHub followers" /></a>
 
 </div>
 
@@ -59,8 +59,8 @@ I'm a security practitioner interested in **finding vulnerabilities, understandi
 ### `$ git log --oneline --stat`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riyyas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9C0&text_color=C9D1D9&icon_color=22D3EE" height="165" alt="GitHub activity statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyyas&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9C0&text_color=C9D1D9" height="165" alt="Most-used GitHub repository languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=riyas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9C0&text_color=C9D1D9&icon_color=22D3EE" height="165" alt="GitHub activity statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyas&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9C0&text_color=C9D1D9" height="165" alt="Most-used GitHub repository languages" />
 </div>
 
 > Activity cards reflect public GitHub data, not a complete picture of my security work.
@@ -71,8 +71,8 @@ I'm a security practitioner interested in **finding vulnerabilities, understandi
 
 **Interested in security research, cloud security or collaborating on a practical project?**
 
-<a href="https://github.com/riyyas?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Repositories-0B1725?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" /></a>
-<a href="https://github.com/riyyas"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-087F8C?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+<a href="https://github.com/riyas?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Repositories-0B1725?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" /></a>
+<a href="https://github.com/riyas"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-087F8C?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br/><br/>
 
