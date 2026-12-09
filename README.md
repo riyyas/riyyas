@@ -1,133 +1,75 @@
 <div align="center">
 
-<img src="assets/security-header.svg" alt="Riyas — Offensive Security and AWS Cloud" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07121f,50:0b4d63,100:00c2a8&height=210&section=header&text=RIYAS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Offensive%20Security%20%7C%20Cloud%20Security&descAlignY=59&descSize=18" width="100%" alt="riyas — Offensive Security and Cloud Security" />
+
+<a href="https://github.com/riyas"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2900&pause=900&color=00D9C0&center=true&vCenter=true&width=680&lines=Breaking+things+to+make+them+safer.;Web+%26+API+Penetration+Testing;Exploring+AWS+Cloud+Security;Always+learning.+Always+building." alt="Typing animation with security interests" /></a>
 
 <br/>
 
-**Security Consultant • Web & API Penetration Testing • AWS Cloud Security**
-
-<p><i>Finding the weak link. Understanding the attack. Engineering a stronger defense.</i></p>
-
-<a href="https://github.com/riyas?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-0d2535?style=for-the-badge&logo=github&logoColor=54efcf" alt="Explore projects" /></a>
-<a href="https://github.com/riyas?tab=followers"><img src="https://img.shields.io/badge/FOLLOW_MY_WORK-0c655e?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work" /></a>
+<img src="https://komarev.com/ghpvc/?username=riyas&label=Profile%20Views&color=0e7490&style=for-the-badge" alt="GitHub profile views" />
+<a href="https://github.com/riyas?tab=followers"><img src="https://img.shields.io/github/followers/riyas?label=Followers&style=for-the-badge&color=0e7490&labelColor=0b1725" alt="GitHub followers" /></a>
 
 </div>
 
 ---
 
-### 🧑‍💻 About me
+### `$ whoami`
 
-```yaml
-handle: riyas
-domain: [Offensive Security, Cloud Security]
-core_focus: [Web Penetration Testing, API Security, AWS Security]
-tools: [Burp Suite, Nmap, Kali Linux, Python, Bash]
-mindset: "Learn by doing. Secure by understanding."
+I'm a security practitioner interested in **finding vulnerabilities, understanding attack paths, and strengthening defenses**. My work and learning focus on **web and API penetration testing**, with a growing emphasis on **AWS cloud security**.
+
+- 🔍 **Offensive security:** Web & API security assessments, authentication and authorization flaws, OWASP Top 10.
+- ☁️ **Cloud security:** AWS IAM, logging and monitoring, network controls, detection and incident response.
+- 🛠️ **Hands-on mindset:** Security labs, practical testing, scripting and continuous learning.
+- 🎯 **Current direction:** Building deeper cloud security expertise and security-focused projects.
+
+### `$ ls ./toolkit`
+
+**Security testing**
+
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-F36C3D?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-276DC3?style=for-the-badge&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-155D9B?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-111827?style=for-the-badge&logo=owasp&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+**Cloud & infrastructure**
+
+![AWS](https://img.shields.io/badge/Amazon%20Web%20Services-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![IAM](https://img.shields.io/badge/AWS%20IAM-1F2937?style=for-the-badge)
+![CloudTrail](https://img.shields.io/badge/CloudTrail-1F2937?style=for-the-badge)
+![GuardDuty](https://img.shields.io/badge/GuardDuty-1F2937?style=for-the-badge)
+![Terraform](https://img.shields.io/badge/Terraform%20%7C%20Exploring-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+
+**Scripting & systems**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
+### `$ cat focus.txt`
+
+```text
+[01] Application Security  → Web/API testing, access control, business logic
+[02] AWS Cloud Security   → Identity, network security, monitoring, response
+[03] Security Automation  → Python, Bash and infrastructure as code
+[04] Practical Learning   → Labs, write-ups and hands-on projects
 ```
 
-I'm a security practitioner focused on **web and API penetration testing**, access control issues, and practical vulnerability research. I'm expanding into **AWS cloud security**, with an interest in identity, detection, incident response, and secure infrastructure.
 
-- 🔐 I explore vulnerabilities such as **IDOR, XSS, SQL injection, SSRF, and authorization flaws**.
-- ☁️ I'm strengthening my knowledge of **AWS IAM, CloudTrail, GuardDuty, Security Hub, and VPC security**.
-- ⚙️ I use **Python and Bash** to streamline hands-on security workflows.
-- 🧪 I enjoy **Hack The Box**, labs, and learning through real scenarios.
-
-### 🛡️ My security dashboard
-
-<div align="center">
-<img src="assets/security-focus.svg" alt="Illustrated focus on web and API security, cloud defense, and automation; decorative bar lengths are not proficiency measurements" width="100%" />
-</div>
-
-### ⚡ Tech arsenal
+### `$ ./connect.sh`
 
 <div align="center">
 
-**Offensive Security**
+**Interested in security research, cloud security or collaborating on a practical project?**
 
-<img src="https://skillicons.dev/icons?i=kali,linux&theme=dark" alt="Kali Linux and Linux" />
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-F36C3D?style=flat-square&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-245B91?style=flat-square)
-![Metasploit](https://img.shields.io/badge/Metasploit-145F9C?style=flat-square)
-![OWASP](https://img.shields.io/badge/OWASP-161B22?style=flat-square&logo=owasp&logoColor=white)
-
-**Cloud & Infrastructure**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform&theme=dark" alt="AWS, Docker, Terraform (learning)" />
-
-![IAM](https://img.shields.io/badge/AWS-IAM-F59E0B?style=flat-square)
-![CloudTrail](https://img.shields.io/badge/AWS-CloudTrail-F59E0B?style=flat-square)
-![GuardDuty](https://img.shields.io/badge/AWS-GuardDuty-F59E0B?style=flat-square)
-![Security Hub](https://img.shields.io/badge/AWS-Security_Hub-F59E0B?style=flat-square)
-
-**Languages & Scripting**
-
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,git,github&theme=dark" alt="Python, Bash, PowerShell, Git and GitHub" />
-
-</div>
-
-<sub>Terraform is part of my ongoing learning, not a claim of production expertise.</sub>
-
-
-### 🧪 What I'm exploring
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🔎 Application Security**
-
-Authorization testing, OWASP Top 10, web and API attack surfaces, and clear remediation guidance.
-
-</td>
-<td width="50%" valign="top">
-
-**☁️ Cloud Defense**
-
-Identity boundaries, secure AWS networking, centralized audit logging, threat detection and response.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**⚙️ Automation**
-
-Python and Bash utilities that make repeatable security tasks easier and more consistent.
-
-</td>
-<td valign="top">
-
-**🎯 Hands-on Labs**
-
-Hack The Box practice, security scenarios, and real-world troubleshooting.
-
-</td>
-</tr>
-</table>
-
-### 📈 GitHub activity
-
-<!-- GitHub's native contribution graph appears on the profile page. Avoid unreliable hosted stats cards. -->
-<div align="center">
-<a href="https://github.com/riyas?tab=repositories"><img src="https://img.shields.io/badge/BROWSE-REPOSITORIES-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="Browse public repositories" /></a>
-<a href="https://github.com/riyas?tab=overview"><img src="https://img.shields.io/badge/VIEW-CONTRIBUTIONS-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contributions" /></a>
-</div>
-
-> My GitHub profile's built-in contribution graph shows public activity without relying on a third-party statistics-card server.
-
----
-
-<div align="center">
-
-### 🤝 Let's connect
-
-**Open to learning, collaboration, and interesting security challenges.**
-
-<a href="https://github.com/riyas"><img src="https://img.shields.io/badge/GitHub-riyas-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://github.com/riyas?tab=repositories"><img src="https://img.shields.io/badge/Explore%20My%20Repositories-0B1725?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" /></a>
+<a href="https://github.com/riyas"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-087F8C?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br/><br/>
 
-<code>stay curious // think like an attacker // build like a defender</code>
+<sub>Security is a process, not a product. Keep questioning. Keep learning.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07121f,50:0b4d63,100:00c2a8&height=110&section=footer" width="100%" alt="" />
 
 </div>
