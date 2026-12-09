@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/security-header.svg" alt="Riyyas — Offensive Security and AWS Cloud" width="100%" />
+<img src="assets/security-header.svg" alt="Riyas — Offensive Security and AWS Cloud" width="100%" />
 
 <br/>
 
@@ -8,8 +8,8 @@
 
 <p><i>Finding the weak link. Understanding the attack. Engineering a stronger defense.</i></p>
 
-<a href="https://github.com/riyyas?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-0d2535?style=for-the-badge&logo=github&logoColor=54efcf" alt="Explore projects" /></a>
-<a href="https://github.com/riyyas?tab=followers"><img src="https://img.shields.io/badge/FOLLOW_MY_WORK-0c655e?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work" /></a>
+<a href="https://github.com/riyas?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-0d2535?style=for-the-badge&logo=github&logoColor=54efcf" alt="Explore projects" /></a>
+<a href="https://github.com/riyas?tab=followers"><img src="https://img.shields.io/badge/FOLLOW_MY_WORK-0c655e?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work" /></a>
 
 </div>
 
@@ -18,7 +18,7 @@
 ### 🧑‍💻 About me
 
 ```yaml
-handle: riyyas
+handle: riyas
 domain: [Offensive Security, Cloud Security]
 core_focus: [Web Penetration Testing, API Security, AWS Security]
 tools: [Burp Suite, Nmap, Kali Linux, Python, Bash]
@@ -68,13 +68,6 @@ I'm a security practitioner focused on **web and API penetration testing**, acce
 
 <sub>Terraform is part of my ongoing learning, not a claim of production expertise.</sub>
 
-### 🏅 Certifications & learning
-
-| Credential / goal | Status |
-| :--- | :--- |
-| Certified Ethical Hacker (CEH) | ✅ Completed |
-| Offensive Security Certified Professional (OSCP) | 📚 In progress |
-| AWS Security Specialty | ☁️ Focus area |
 
 ### 🧪 What I'm exploring
 
@@ -117,8 +110,8 @@ Hack The Box practice, security scenarios, and real-world troubleshooting.
 
 <!-- GitHub's native contribution graph appears on the profile page. Avoid unreliable hosted stats cards. -->
 <div align="center">
-<a href="https://github.com/riyyas?tab=repositories"><img src="https://img.shields.io/badge/BROWSE-REPOSITORIES-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="Browse public repositories" /></a>
-<a href="https://github.com/riyyas?tab=overview"><img src="https://img.shields.io/badge/VIEW-CONTRIBUTIONS-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contributions" /></a>
+<a href="https://github.com/riyas?tab=repositories"><img src="https://img.shields.io/badge/BROWSE-REPOSITORIES-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="Browse public repositories" /></a>
+<a href="https://github.com/riyas?tab=overview"><img src="https://img.shields.io/badge/VIEW-CONTRIBUTIONS-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contributions" /></a>
 </div>
 
 > My GitHub profile's built-in contribution graph shows public activity without relying on a third-party statistics-card server.
@@ -131,7 +124,7 @@ Hack The Box practice, security scenarios, and real-world troubleshooting.
 
 **Open to learning, collaboration, and interesting security challenges.**
 
-<a href="https://github.com/riyyas"><img src="https://img.shields.io/badge/GitHub-riyyas-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://github.com/riyas"><img src="https://img.shields.io/badge/GitHub-riyas-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
 <br/><br/>
 
