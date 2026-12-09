@@ -56,14 +56,6 @@ I'm a security practitioner interested in **finding vulnerabilities, understandi
 [04] Practical Learning   → Labs, write-ups and hands-on projects
 ```
 
-### `$ git log --oneline --stat`
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riyas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9C0&text_color=C9D1D9&icon_color=22D3EE" height="165" alt="GitHub activity statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyas&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9C0&text_color=C9D1D9" height="165" alt="Most-used GitHub repository languages" />
-</div>
-
-> Activity cards reflect public GitHub data, not a complete picture of my security work.
 
 ### `$ ./connect.sh`
 
