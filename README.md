@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07121f,50:0b4d63,100:00c2a8&height=210&section=header&text=RIYYAS&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Offensive%20Security%20%7C%20Cloud%20Security&descAlignY=59&descSize=18" width="100%" alt="Riyas — Offensive Security and Cloud Security" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07121f,50:0b4d63,100:00c2a8&height=210&section=header&text=Riyas&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Offensive%20Security%20%7C%20Cloud%20Security&descAlignY=59&descSize=18" width="100%" alt="Riyas — Offensive Security and Cloud Security" />
 
 <a href="https://github.com/riyas"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2900&pause=900&color=00D9C0&center=true&vCenter=true&width=680&lines=Breaking+things+to+make+them+safer.;Web+%26+API+Penetration+Testing;Exploring+AWS+Cloud+Security;Always+learning.+Always+building." alt="Typing animation with security interests" /></a>
 
